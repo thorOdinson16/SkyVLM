@@ -7,6 +7,8 @@ RTX 5070 Laptop GPU (8 GB VRAM). It writes a structured caption for an aerial im
 Everything is trained here: the vision encoder (masked image modeling), the language model
 (FineWeb-Edu + captions), a CLIP-style alignment step, and the VLM that joins them.
 
+https://github.com/user-attachments/assets/437c7f56-817e-4402-bd21-d900d61eb8cb
+
 ## Results
 
 Official SkyScript test captions, greedy decoding, all 30k images:
