@@ -7,7 +7,7 @@ RTX 5070 Laptop GPU (8 GB VRAM). It writes a structured caption for an aerial im
 Everything is trained here: the vision encoder (masked image modeling), the language model
 (FineWeb-Edu + captions), a CLIP-style alignment step, and the VLM that joins them.
 
-https://github.com/user-attachments/assets/437c7f56-817e-4402-bd21-d900d61eb8cb
+https://github.com/user-attachments/assets/bda1f024-e63c-4f58-98e7-0edca75ee83f
 
 ## Results
 
